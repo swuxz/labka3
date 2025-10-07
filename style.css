@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top left, #10131a, #0a0d13 80%);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #ffbcbc;
+}
+
+.cart img {
+  width: 22px;
+  height: 22px;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 80vh;
+}
+
+.bg-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 270px;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.05);
+  letter-spacing: 10px;
+  z-index: 1;
+}
+
+.drone-img {
+  width: 550px;
+  z-index: 2;
+  position: relative;
+  margin-top: 60px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+.desc {
+  color: #c7c7c7;
+  font-size: 15px;
+  max-width: 600px;
+  margin: 10px auto;
+  line-height: 1.6;
+  z-index: 2;
+  position: relative;
+}
+
+.buy-btn {
+  background: #f7dada;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  padding: 14px 40px;
+  border-radius: 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.buy-btn:hover {
+  background: white;
+}
+
+/* SIDE TEXT */
+.side-text {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #ccc;
+  letter-spacing: 1px;
+}
+
+.side-text .line {
+  width: 1px;
+  height: 80px;
+  background: #ccc;
+}
